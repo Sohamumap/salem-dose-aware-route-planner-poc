@@ -1,0 +1,8 @@
+{"edges": [
+  ["dock", "corridor_A", 60, 0.01], ["corridor_A", "pump_room", 45, 0.2], ["corridor_A", "valve_gallery", 90, 0.05],
+  ["pump_room", "valve_gallery", 30, 2.5], ["valve_gallery", "hx_bay", 60, 0.1], ["pump_room", "hx_bay", 40, 1.8],
+  ["corridor_A", "corridor_B", 120, 0.02], ["corridor_B", "hx_bay", 50, 0.15], ["corridor_B", "tank_vault", 70, 0.3],
+  ["hx_bay", "tank_vault", 25, 4.0]],
+ "points": {"pump_room": {"dwell": 180, "rate": 0.8}, "hx_bay": {"dwell": 240, "rate": 1.2},
+            "valve_gallery": {"dwell": 120, "rate": 0.4}, "tank_vault": {"dwell": 300, "rate": 3.0}},
+ "dock": "dock", "budget_mSv": 0.5}
